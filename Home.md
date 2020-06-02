@@ -10,4 +10,4 @@ Before we get started I'd like to preface a few things. If you have feature requ
 
 ***
 
-If you need help getting started you can go [here](getting_started) or you can jump right to the [commands](commands)
+If you need help getting started you can go [here](getting-started) or you can jump right to the [commands](commands)
