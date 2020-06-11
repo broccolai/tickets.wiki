@@ -10,5 +10,5 @@ Before we get started I'd like to preface a few things. If you have feature requ
 
 ***
 
-If you need help getting started you can go [here](getting-started), you can jump right to the [commands](commands) or view how to setup [discord integration](discord integration)
+If you need help getting started you can go [here](getting-started), you can jump right to the [commands](commands) or view how to setup [discord integration](discord-integration)
 
