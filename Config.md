@@ -21,7 +21,7 @@ how many minutes before the next reminder appears
 **mysql**
 Defaults to false
 
-**other storage settings are only applicable if mysql is set to true
+**other storage settings are only applicable if mysql is set to true**
 
 ### discord
 **enabled**
