@@ -132,7 +132,7 @@ Here is a list of all the current commands; if you see anything missing please l
     <th>Description</th>
   </tr>
   <tr>
-    <td>highscore [TIME AMOUNT]</td>
+    <td>highscore [time]</td>
     <td>puretickets.staff.highscore</td>
     <td>view staffs ticket completions in the specified time amount</td>
   </tr>
