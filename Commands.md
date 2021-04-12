@@ -37,12 +37,6 @@ Here is a list of all the current commands; if you see anything missing please l
     <td>show the ticket at the supplied index</td>
   </tr>
   <tr>
-    <td>list &lt;Status&gt;</td>
-    <td>l</td>
-    <td>tickets.user.status</td>
-    <td>lists all your current tickets with the ability to filter to a specific ticket status</td>
-  </tr>
-  <tr>
     <td>log &lt;Index&gt;</td>
     <td>N/A</td>
     <td>tickets.user.log</td>
@@ -69,8 +63,8 @@ Here is a list of all the current commands; if you see anything missing please l
   <tr>
     <td>pick &lt;Player&gt; [Index]</td>
     <td>p</td>
-    <td>tickets.staff.pick</td>
-    <td>pick the most recent ticket by the provided player or a specific ticket at the optional index</td>
+    <td>tickets.staff.claim</td>
+    <td>claim the most recent ticket by the provided player or a specific ticket at the optional index</td>
   </tr>
   <tr>
     <td>assign &lt;Staff&gt; &lt;Player&gt; [Index]</td>
@@ -87,8 +81,8 @@ Here is a list of all the current commands; if you see anything missing please l
   <tr>
     <td>yield &lt;Player&gt; [Index]</td>
     <td>y</td>
-    <td>tickets.staff.yield</td>
-    <td>yields the most recent ticket by the provided player or a specific ticket at the optional index</td>
+    <td>tickets.staff.unclaim</td>
+    <td>unclaim the most recent ticket by the provided player or a specific ticket at the optional index</td>
   </tr>
   <tr>
     <td>note &lt;Player&gt; &lt;Index&gt; &lt;Message&gt;</td>
@@ -138,18 +132,8 @@ Here is a list of all the current commands; if you see anything missing please l
     <th>Description</th>
   </tr>
   <tr>
-    <td>info</td>
-    <td>N/A</td>
-    <td>view the version number</td>
-  </tr>
-  <tr>
-    <td>settings [Setting] [Value]</td>
-    <td>tickets.user.settings</td>
-    <td>configures a setting to be on or off for the sender</td>
-  </tr>
-  <tr>
-    <td>reload</td>
-    <td>tickets.staff.reload</td>
-    <td>reloads the plugin</td>
+    <td>highscore [TIME AMOUNT]</td>
+    <td>puretickets.staff.highscore</td>
+    <td>view staffs ticket completions in the specified time amount</td>
   </tr>
 </table>
